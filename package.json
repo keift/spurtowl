@@ -9,16 +9,16 @@
   "dependencies": {
     "@elysiajs/cors": "^1.4.1",
     "@keift/utils": "^1.0.2",
-    "@types/bun": "^1.3.8",
+    "@types/bun": "^1.3.12",
     "@types/request-ip": "^0.0.41",
     "chess.js": "^1.4.0",
-    "dayjs": "^1.11.19",
-    "elysia": "^1.4.22",
+    "dayjs": "^1.11.20",
+    "elysia": "^1.4.28",
     "piscina": "^5.1.4",
-    "prettier": "^3.8.1",
+    "prettier": "^3.8.3",
     "request-ip": "^3.3.0",
-    "rulint": "^1.0.5",
-    "slugify": "^1.6.6",
-    "yuppi": "^1.4.2"
+    "rulint": "^1.1.4",
+    "slugify": "^1.6.9",
+    "yuppi": "^1.4.3"
   }
 }
