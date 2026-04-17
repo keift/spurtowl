@@ -17,7 +17,6 @@ global.config = config;
 
 global.Yuppi = new Yuppi({ output_dir: './src/generated/yuppi' });
 global.Logger = new Logger({ scope: 'Spurtowl' });
-global.NumberFormat = new Intl.NumberFormat('en-US', { minimumFractionDigits: 4, maximumFractionDigits: 4 });
 
 await buildRouter();
 

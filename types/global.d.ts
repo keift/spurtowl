@@ -8,5 +8,4 @@ declare global {
 
   var Yuppi: Yuppi;
   var Logger: Logger;
-  var NumberFormat: Intl.NumberFormat;
 }
